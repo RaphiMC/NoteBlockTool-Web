@@ -45,9 +45,9 @@ repositories {
 
 dependencies {
     teavmCompileOnly "org.teavm:teavm-core:0.17.0"
-    teavmImplementation "org.bouncycastle:bcprov-jdk18on:1.86"
+    teavmImplementation "org.bouncycastle:bcprov-jdk18on:1.87"
 
-    implementation "com.google.guava:guava:33.7.2-jre"
+    implementation "com.google.guava:guava:33.8.0-jre"
     implementation "net.raphimc:note-block-renderer:1.0.0-20261119.230058-14"
 }
 
