@@ -1,6 +1,8 @@
 /*
  * This file is part of NoteBlockTool-Web - https://github.com/RaphiMC/NoteBlockTool-Web
- * Copyright (C) 2026-2026 RK_01/RaphiMC and contributors
+ * Copyright (C) 2026-2027 RK_01/RaphiMC and contributors
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
